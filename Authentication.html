@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // WRITE A JAVASCRIPT THAT PROMPT THE USERNAME AND PASSWORD AND COMPARES IF THEY ARE THE SAME  TO THE ONES SAVED FROM MEMORY
+        // IF TRUE RETURN WELCOME TO YOUR PORTAL
+        // ELSE ACCESS DENIED
+        // THIS IS AN AUTHENTICATION SYSTEM
+
+        const savedUsername = 'joy';
+        const savedPassword = '123';
+
+        let user_name = prompt("Enter your username :");
+        let password = prompt("Enter your password :");
+
+        if(user_name === savedUsername && password === savedPassword) { 
+            alert("Welcome to your portal!");
+            console.log("Welcome to your portal!");
+        }else{
+            alert("Access Deined!")
+            console.log("Access denied!");
+        }
+
+
+    </script>
+    
+</body>
+</html>
